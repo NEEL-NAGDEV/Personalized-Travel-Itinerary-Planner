@@ -76,3 +76,24 @@ button:hover {
 .result li {
   margin-bottom: 8px;
 }
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #c62828;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.budget-details {
+  border-top: 1px solid #d5e5dd;
+  margin-top: 20px;
+  padding-top: 12px;
+}
+
+.budget-details p {
+  margin: 8px 0;
+}
