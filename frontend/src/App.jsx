@@ -56,7 +56,7 @@ function App() {
         <input
           type="number"
           min="1"
-          max="14"
+          max="5"
           value={days}
           onChange={(e) => setDays(e.target.value)}
         />
